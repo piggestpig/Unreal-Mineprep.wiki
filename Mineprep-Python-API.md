@@ -903,12 +903,16 @@ Mineprep依赖引擎的OpenCV和Python Foundation Packages插件。里面有nump
 
 > 另外，Python Foundation Packages的简介已经很久没更新了，里面竟然还写着PyTorch，但是实际上，最近几个引擎版本都不会装PyTorch了
 
+<br>
+
 
 # C++扩展API
 
 安装实验性功能后，可调用 `unreal.mineprep` 模块使用C++扩展函数。
 
-只有拼尽全力无法避免的时候才值得用C++扩展API。我们依旧推荐您查看[源码](https://github.com/piggestpig/Unreal-Mineprep/tree/main/%E5%AE%9E%E9%AA%8C%E6%80%A7%E5%8A%9F%E8%83%BD(C%2B%2B)/Mineprep/Source/Mineprep/Public)获取最新信息，因为文档可能滞后或不准确。
+只有拼尽全力无法避免的情况才值得用C++扩展API。
+
+***我们依旧推荐您查看[源码](https://github.com/piggestpig/Unreal-Mineprep/blob/main/%E5%AE%9E%E9%AA%8C%E6%80%A7%E5%8A%9F%E8%83%BD(C%2B%2B)/Mineprep/Source/Mineprep/Public/MineprepBPLibrary.h)获取最新信息，因为文档可能滞后或不准确。***
 
 <details>
 <summary>展开细节</summary>
