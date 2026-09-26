@@ -920,7 +920,7 @@ Mineprep依赖引擎的OpenCV和Python Foundation Packages插件。里面有nump
 <details>
 <summary>展开细节</summary>
 
-## class unreal.mineprep
+**class unreal.mineprep**
 
 ```py
 def set_editor_ui_scale(scale: float) -> float
