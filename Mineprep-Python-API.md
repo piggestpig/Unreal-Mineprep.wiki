@@ -7,7 +7,7 @@
 
 把引擎底部的命令行切换为Python模式，输入代码，按回车即可运行。
 
-![image](https://github.com/user-attachments/assets/ee45270f-b503-4512-a972-9a8b0cf28c1e)
+![image](https://github.com/user-attachments/assets/f7ee531f-c2ef-431b-9ddd-83c756d59ed5)
 
 在引擎启动时，会自动执行import unreal和import mineprep，无需在命令行中重复导入。
 
@@ -16,6 +16,9 @@
 ## 输出日志
 
 python的print()会在日志中打印信息，报错时会在日志中静默显示traceback。如果运行一段代码没反应，去看看是不是报错了↓
+
+![image](https://github.com/user-attachments/assets/3be830a8-9578-47d6-9786-459e9ce7c5cc)
+
 
 > 注：print() 实际上是被转发到引擎日志中，转发的性能较差  
 > 使用unreal.log()高效打印信息  
