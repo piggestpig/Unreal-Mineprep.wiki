@@ -30,6 +30,7 @@ python的print()会在日志中打印信息，报错时会在日志中静默显�
 
 ![image](https://github.com/user-attachments/assets/69834b3e-b99d-4b7b-9deb-405ec4e6f341)
 
+直接运行`mineprep.panel()`会打印所有面板的名称
 
 ## 创建UI界面
 
