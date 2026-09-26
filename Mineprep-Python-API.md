@@ -28,7 +28,7 @@ python的print()会在日志中打印信息，报错时会在日志中静默显�
 
 勾选设置中的“Python工具提示”，会显示每个可交互控件的Python接口。你可以通过代码点击按钮或读写值。
 
-![image](https://github.com/user-attachments/assets/7612c177-ee5d-4d9e-bd99-129a95851467)
+![image](https://github.com/user-attachments/assets/69834b3e-b99d-4b7b-9deb-405ec4e6f341)
 
 
 ## 创建UI界面
